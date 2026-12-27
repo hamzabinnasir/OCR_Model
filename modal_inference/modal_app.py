@@ -65,7 +65,7 @@ class OCR:
         hf_cache.commit()
 
     @modal.method()
-    def ocr(self, data: bytes, lang: str = "en") -> dict:
+    def ocr(self, data: bytes, lang: str = "en", prompt: str = "") -> dict:
         import base64
         import io
 
@@ -78,7 +78,7 @@ class OCR:
         buf = io.BytesIO()
         img.save(buf, format="PNG")
         b64 = base64.b64encode(buf.getvalue()).decode()
-        prompt = f"{PROMPT} {LANG_HINT.get(lang, '')}".strip()
+        prompt = prompt or f"{PROMPT} {LANG_HINT.get(lang, '')}".strip()
         messages = [{
             "role": "user",
             "content": [
