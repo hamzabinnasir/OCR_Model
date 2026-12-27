@@ -1,0 +1,2 @@
+Scanned documents often contain random speckle noise
+which can confuse character recognition engines.

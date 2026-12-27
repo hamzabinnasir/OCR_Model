@@ -1,0 +1,20 @@
+﻿engine,image,time_s,peak_ram_mb,cer,wer,load_time_s,load_ram_mb,error,prediction
+easyocr,01_clean_sentence.png,1.683,564.0,0.0227,0.1111,42.34,850.8,,The quick brown fox jumps over the lazy dog:
+easyocr,02_clean_paragraph.png,5.237,610.9,0.007,0.0526,42.34,850.8,,"Optical character recognition converts images of printed text into machine readable characters. Accuracy depends on font, resolution and noise_"
+easyocr,03_serif_title.png,2.14,604.5,0.0,0.0,42.34,850.8,,Annual Report 2026 Department of Computer Science
+easyocr,04_invoice.png,4.161,704.1,0.2857,0.6364,42.34,850.8,,"INVOICE No _ 48213 Date: 15 December 2026 Item: Laptop Charger Qty: 2 Subtotal: 6,900 . 00 Tax (5%) : 345. 00 Total Due: 7,245.00
+Price: 3,450 . 00"
+easyocr,05_receipt.png,2.229,583.6,0.1099,0.875,42.34,850.8,,"CITY MART Milk 1L 180 . 00 Bread 120 . 00 Eggs (12 ) 360 . 00 TOTAL 660 , 00 Thank you for shopping!"
+easyocr,06_numbers_dates.png,1.952,600.1,0.0122,0.1111,42.34,850.8,,Phone: 0300-1234567 Email: info@example.com Order ID: A7-93K2204 Date: 12/05/2026
+easyocr,07_bold_heading.png,2.008,619.5,0.0,0.0,42.34,850.8,,WARNING: HIGH VOLTAGE Authorized personnel only
+easyocr,08_small_text.png,1.906,588.7,0.0,0.0,42.34,850.8,,This paragraph is set in a small font size to test how well each engine reads low resolution text. Small text is common in scanned legal documents.
+easyocr,09_noisy.png,2.246,640.3,0.0099,0.0769,42.34,850.8,,Scanned documents often contain random speckle noise which can confuse character recognition engines
+easyocr,10_blurred.png,1.856,625.6,0.0,0.0,42.34,850.8,,Motion or focus blur reduces the sharpness of characters in photographed documents.
+easyocr,11_rotated.png,2.406,686.5,0.3085,0.3846,42.34,850.8,,pages are rarely perfectly straight: Photographed small tilt can reduce accuracy noticeably: A
+easyocr,12_low_contrast.png,1.981,656.1,0.0109,0.0556,42.34,850.8,,Faded print on yellowed paper is hard to read when the contrast between ink and page is low:
+easyocr,13_dark_mode.png,1.86,639.9,0.0308,0.1818,42.34,850.8,,White text on a dark background Screenshots often Iook like this_
+easyocr,14_mixed_case.png,1.733,623.3,0.1029,0.4286,42.34,850.8,,Python 3.10 NumPy 2.1 OpenCV 5 .1 GPU: NVIDIA RTX 4090 _ RAM: 64GB
+easyocr,15_two_column_like.png,2.068,631.8,0.0,0.0,42.34,850.8,,"Name: Ahmed Khan Age: 24 City: Faisalabad Role: Engineer Skills: Python, SQL, Machine Learning"
+easyocr,16_long_paragraph.png,4.32,713.9,0.0039,0.0222,42.34,850.8,,Machine learning models are evaluated on held out data to estimate how they will perform in the real world. Character error rate measures the edits needed to turn the predicted text into the reference text. Word error rate does the same at the word level:
+easyocr,img1.png,2.711,751.7,0.1667,0.5,42.34,850.8,,"Hello
+Worla!"

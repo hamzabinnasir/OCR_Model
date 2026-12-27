@@ -1,0 +1,4 @@
+Phone: 0300-1234567
+Email: info@example.com
+Order ID: A7-93K-2204
+Date: 12/05/2026

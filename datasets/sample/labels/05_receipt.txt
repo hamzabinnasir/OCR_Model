@@ -1,0 +1,6 @@
+CITY MART
+Milk 1L          180.00
+Bread            120.00
+Eggs (12)        360.00
+TOTAL            660.00
+Thank you for shopping!

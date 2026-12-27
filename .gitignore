@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+models/
+results/*.csv
+datasets/*/images/*
+results/text/
+
+.ocr_api_key
+
+.env

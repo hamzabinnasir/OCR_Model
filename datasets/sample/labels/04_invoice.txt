@@ -1,0 +1,6 @@
+INVOICE No. 48213
+Date: 15 December 2026
+Item: Laptop Charger   Qty: 2   Price: 3,450.00
+Subtotal: 6,900.00
+Tax (5%): 345.00
+Total Due: 7,245.00

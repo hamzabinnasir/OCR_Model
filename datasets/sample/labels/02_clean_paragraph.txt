@@ -1,0 +1,3 @@
+Optical character recognition converts images of
+printed text into machine readable characters.
+Accuracy depends on font, resolution and noise.

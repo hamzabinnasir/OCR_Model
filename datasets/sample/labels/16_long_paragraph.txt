@@ -1,0 +1,5 @@
+Machine learning models are evaluated on held out data
+to estimate how they will perform in the real world.
+Character error rate measures the edits needed to
+turn the predicted text into the reference text.
+Word error rate does the same at the word level.

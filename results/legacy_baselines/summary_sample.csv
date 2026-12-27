@@ -1,0 +1,4 @@
+engine,images,CER,WER,avg_time_s,max_time_s,peak_ram_mb,load_time_s
+easyocr,17,0.063,0.2021,2.4998,5.237,751.7,42.34
+rapidocr,17,0.0835,0.3468,4.0497,6.019,851.6,1.0
+tesseract,17,1.0,1.0,0.0397,0.075,64.1,0.06

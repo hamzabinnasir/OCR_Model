@@ -1,0 +1,89 @@
+﻿engine,image,time_s,peak_ram_mb,cer,wer,load_time_s,load_ram_mb,error,prediction
+rapidocr,01_clean_sentence.png,3.482,851.6,0.0,0.0,1.0,117.9,,"The
+quick brown fox jumps 
+over the
+lazy
+dog."
+rapidocr,02_clean_paragraph.png,5.252,373.5,0.014,0.0526,1.0,117.9,,"Optical character recognition converts i
+images of
+printed text into
+machine readable characters.
+Accuracy
+depends on font, resolution and noise."
+rapidocr,03_serif_title.png,3.006,521.9,0.0204,0.1429,1.0,117.9,,"Annual
+Rep0rt 2026
+Department of Computer
+Science"
+rapidocr,04_invoice.png,4.824,292.5,0.0643,0.5909,1.0,117.9,,"INV0ICENo.48213
+Date:15December2026
+Item: Laptop Charger
+Qty:2
+Price: 3,450.00
+Subtotal:6,900.00
+Tax (5%): 345.00
+TotalDue: 7,245.00"
+rapidocr,05_receipt.png,3.961,200.1,0.011,0.125,1.0,117.9,,"CITYMART
+Milk 1L
+180.00
+Bread
+120.00
+Eggs (12)
+360.00
+TOTAL
+660.00
+Thank you for shopping!"
+rapidocr,06_numbers_dates.png,2.398,219.9,0.0488,0.7778,1.0,117.9,,"Phone:0300-1234567
+Email: info@example.com
+OrderID:A7-93K-2204
+Date:12/05/2026"
+rapidocr,07_bold_heading.png,3.674,375.0,0.2553,0.6667,1.0,117.9,,"WARNING:I
+HIGH
+HVOLTAGE
+Authorized
+only
+personnel"
+rapidocr,08_small_text.png,3.911,370.5,0.1088,0.7037,1.0,117.9,,"Thisparagraphis set in a small font size to test
+howwelleachenginereadslowresolutiontext.
+Smalltextiscommoninscannedlegaldocuments."
+rapidocr,09_noisy.png,5.821,555.3,0.0198,0.0769,1.0,117.9,,"Scanned documents often contain random speckle noise
+which
+n can confuse character recognition engines."
+rapidocr,10_blurred.png,4.716,433.4,0.0843,0.75,1.0,117.9,,"Motionorfocus
+blurreduces
+thesharpness
+ofcharacters
+s in photographed documents."
+rapidocr,11_rotated.png,4.128,384.3,0.5319,0.4615,1.0,117.9,,A small tilt can reduce accuracy noticeably.
+rapidocr,12_low_contrast.png,6.019,447.6,0.0109,0.1111,1.0,117.9,,"Faded
+print on yellowed
+paper ishard to read
+when the contrast between ink and
+page is low."
+rapidocr,13_dark_mode.png,3.944,378.6,0.0,0.0,1.0,117.9,,"White text on a dark background
+Screenshots often
+look like this."
+rapidocr,14_mixed_case.png,4.249,410.6,0.0882,0.2143,1.0,117.9,,"Python
+3.10
+NumPy
+2.1
+OpenCV 5
+5.1
+GPU:
+NVIDIA
+RTX
+4090,
+RAM:
+64GB"
+rapidocr,15_two_column_like.png,3.892,341.8,0.0426,0.5,1.0,117.9,,"Name:AhmedKhan
+Age:24
+City: Faisalabad
+Role:Engineer
+Skills: Python, SQL, Machine
+Learning"
+rapidocr,16_long_paragraph.png,4.683,354.2,0.0353,0.2222,1.0,117.9,,"Machine learning models are evaluated on held out data
+to estimate how they will perform in the real world.
+Character error rate measures the edits needed to
+turn the predicted text into the reference text.
+Worderrorratedoesthesameatthewordlevel."
+rapidocr,img1.png,0.885,177.9,0.0833,0.5,1.0,117.9,,"Hello
+World!"

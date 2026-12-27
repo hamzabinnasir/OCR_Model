@@ -1,0 +1,7 @@
+# Local client (sirf images bhejta hai aur metrics nikalta hai) - GPU/torch ki zaroorat nahi
+numpy
+pillow
+pandas
+pymupdf
+jiwer
+modal

@@ -1,0 +1,2 @@
+Motion or focus blur reduces the sharpness
+of characters in photographed documents.
